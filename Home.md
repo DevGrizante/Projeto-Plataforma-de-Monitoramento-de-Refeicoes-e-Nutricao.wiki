@@ -6,16 +6,12 @@
 Danilo Yui Honda - 10419625
 
 Jackson Barbosa dos Anjos - 10418478
-
     Trader especializado em hedge cambial e posições direcionais, com experiência em desenvolver algoritmos financeiros para otimizar a execução de ordens no mercado. Atuo também na automação de relatórios e informações essenciais para o cotidiano da empresa. Já fui atendente de loja, vendedor externo e gerente de loja, o que me proporcionou uma visão ampla sobre o relacionamento com o cliente e gestão de equipes.
 
 Luis Felipe Basacchi Darre - 10419477 
-
-    Atualmente, estou cursando o 4° semestre do curso de Ciência da Computação na Universidade Presbiteriana Mackenzie.
-Durante um período, cursei Engenharia Informática e Computacional na Universidade do Porto em Portugal. Experiência que me motivou a explorar e a compreender como a tecnologia molda nosso futuro de maneira fascinante. Através desse percurso, pude mergulhar nas complexidades da programação, algoritmos e sistemas, desenvolvendo uma mentalidade analítica e resolutiva.
+    Atualmente, estou cursando o 4° semestre do curso de Ciência da Computação na Universidade Presbiteriana Mackenzie. Durante um período, cursei Engenharia Informática e Computacional na Universidade do Porto em Portugal. Experiência que me motivou a explorar e a compreender como a tecnologia molda nosso futuro de maneira fascinante. Através desse percurso, pude mergulhar nas complexidades da programação, algoritmos e sistemas, desenvolvendo uma mentalidade analítica e resolutiva.
 
 Raphael Grizante Da Silva - 10416979
-
     Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie. Procuro estágio na área, sou proativo, trabalho em equipe, e busco constantemente aprender e aprofundar meus conhecimentos.
 
 
