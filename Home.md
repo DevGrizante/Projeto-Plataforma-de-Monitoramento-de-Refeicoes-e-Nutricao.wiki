@@ -13,6 +13,7 @@ Luis Felipe Basacchi Darre - 10419477
 Durante um período, cursei Engenharia Informática e Computacional na Universidade do Porto em Portugal. Experiência que me motivou a explorar e a compreender como a tecnologia molda nosso futuro de maneira fascinante. Através desse percurso, pude mergulhar nas complexidades da programação, algoritmos e sistemas, desenvolvendo uma mentalidade analítica e resolutiva.
 
 Raphael Grizante Da Silva - 10416979
+    Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie. Procuro estágio na área, sou proativo, trabalho em equipe, e busco constantemente aprender e aprofundar meus conhecimentos.
 
 
 ***Tema do Projeto:***
