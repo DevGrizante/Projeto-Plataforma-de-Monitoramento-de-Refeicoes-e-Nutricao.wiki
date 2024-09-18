@@ -3,6 +3,7 @@
 **Disciplina : Projeto de Software**
 
 ***Integrantes/ Mini-currículo:***
+
 Danilo Yui Honda - 10419625
     -Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie, atualmente cursando o quarto semestre, já trabalhei como instalador de produtos de segurança, como garçom e participo da residência da Mackenzie onde desenvolvo projetos de empresas parceiras da faculdade. Experiências que me proporcionaram saber lidar com o contato ao cliente, trabalho em equipe e desenvolver um inglês fluente.
 
