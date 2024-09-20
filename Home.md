@@ -24,7 +24,7 @@ Um aplicativo onde os usuários podem registrar suas refeições diárias, calcu
 
 
 ***Diagrama de Casos de Uso***
-![image](https://github.com/user-attachments/assets/4e15f7d7-baae-47f7-ba4e-0faa9e3cd743)
+![image](https://github.com/user-attachments/assets/925b47bf-8751-474f-b787-d12bf5c1532a)
 
 
 Caso de uso 2 - Definir metas nutricionais: O usuário define metas personalizadas (como número de calorias diárias, ingestão de proteínas, carboidratos e gorduras), que o sistema usa para monitorar e sugerir ajustes.
