@@ -1,6 +1,6 @@
 # Plataforma de Monitoramento de Refeições e Nutrição
 
-# CASO DE USO - Elaborar Plano Nutricional(Luis Felipe Basacchi Darre- 10419477)
+# CASO DE USO - Elaborar Plano Nutricional (Luis Felipe Basacchi Darre - 10419477)
 
 ## Especificação de Requisitos de Software 
 
