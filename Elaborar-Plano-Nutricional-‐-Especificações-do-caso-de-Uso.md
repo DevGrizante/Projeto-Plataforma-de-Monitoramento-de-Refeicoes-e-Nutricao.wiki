@@ -19,7 +19,7 @@
 
 - Objetivo do Documento
 - Definições Acrônimos e Abreviações
-- Caso de Uso – Nome do Caso de Uso
+- Caso de Uso – Elaborar Plano Nutricional
 - Regras de Negócio Casos de Uso
 
 ---
