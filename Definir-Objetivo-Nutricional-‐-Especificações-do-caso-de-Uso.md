@@ -78,6 +78,7 @@ O sistema deve refletir o novo objetivo definido pelo cliente e ajustar os relat
 
 ### Fluxo Alternativo – Passo 3 - O cliente não escolhe um objetivo:
 
+- O cliente não seleciona nenhum dos objetivos.
 - O sistema exibe uma mensagem solicitando que o cliente escolha um objetivo antes de continuar.
 
 ---
