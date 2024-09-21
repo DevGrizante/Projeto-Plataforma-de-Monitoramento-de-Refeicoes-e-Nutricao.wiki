@@ -1,5 +1,6 @@
 # Plataforma de Monitoramento de Refeições e Nutrição
 
+# CASO DE USO - Definir Objetivo Nutricional (Jackson Barbosa dos Anjos - 10418478)
 ## Especificação de Requisitos de Software 
 
 ### Versão 1.0
