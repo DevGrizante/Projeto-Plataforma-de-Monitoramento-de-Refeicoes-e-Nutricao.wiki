@@ -1,8 +1,8 @@
-**Welcome to the Projeto-Plataforma-de-Monitoramento-de-Refeições-e-Nutriçao wiki!**
+# **Welcome to the Projeto-Plataforma-de-Monitoramento-de-Refeições-e-Nutriçao wiki!**
 
-**Disciplina : Projeto de Software**
+## **Disciplina : Projeto de Software**
 
-***Integrantes/ Mini-currículo:***
+# ***Integrantes/ Mini-currículo:***
 
 Danilo Yui Honda - 10419625
     -Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie, atualmente cursando o quarto semestre, trabalho como garçom e participo da residência da Mackeleaps onde desenvolvo projetos de empresas parceiras da faculdade. Experiências que me proporcionaram lidar com o contato ao cliente, trabalho em equipe, gerenciamento de tempo, desenvolver um inglês fluente e habilidades dentro do desenvolvimento de softwares.
@@ -23,7 +23,9 @@ Um aplicativo onde os usuários podem registrar suas refeições diárias, calcu
 
 
 
-***Diagrama de Casos de Uso***
+# ***Diagrama de Casos de Uso***
+
+
 ![image](https://github.com/user-attachments/assets/925b47bf-8751-474f-b787-d12bf5c1532a)
 
 
