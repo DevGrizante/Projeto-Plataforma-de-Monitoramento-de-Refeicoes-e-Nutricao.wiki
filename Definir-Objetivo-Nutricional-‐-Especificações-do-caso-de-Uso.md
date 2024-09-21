@@ -39,9 +39,11 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 
 ## Caso de Uso – Definir Objetivo Nutricional
 
-**Identificador:** UC003  
-**Nome:** Definir objetivo nutricional  
-**Atores:** Cliente e Nutricionista  
+| Identificador | UC004                     |
+|---------------|----------------------------|
+| Nome          | Definir Objetivo Nutricional|
+| Atores        | Cliente e Nutricionista    |
+
 **Sumário:** Este caso de uso descreve o processo no qual o cliente define seu objetivo nutricional na plataforma (como emagrecer, ganhar massa muscular ou melhorar a saúde em geral). Com base no objetivo definido, o sistema poderá sugerir ajustes e monitorar o progresso do cliente.  
 **Complexidade:** Média  
 
@@ -53,33 +55,31 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 
 ### Pré-condições
 
-O usuário deve ter um perfil completo com informações como peso, altura, idade, sexo, nível de atividade física e objetivos gerais de saúde.
+- O usuário deve ter um perfil completo com informações como peso, altura, idade, sexo, nível de atividade física e objetivos gerais de saúde.
 
 ### Pós-condições
 
-O sistema deve refletir o novo objetivo definido pelo cliente e ajustar os relatórios de progresso de acordo com o objetivo.
+- O sistema deve refletir o novo objetivo definido pelo cliente e ajustar os relatórios de progresso de acordo com o objetivo.
 
 ---
 
 ## Fluxo Principal:
 
-1. O cliente acessa a área de definição de objetivo.
-2. O sistema exibe as opções de objetivos (emagrecer, ganhar músculos, etc.).
-3. O cliente seleciona um dos objetivos disponíveis.
-4. O sistema registra o objetivo selecionado e ajusta as recomendações e cálculos nutricionais.
-5. O cliente confirma o objetivo escolhido.
-6. O sistema salva o objetivo e começa a monitorar o progresso com base no objetivo definido.
-7. O nutricionista pode ajustar o objetivo do cliente de acordo com o acompanhamento do progresso.
-8. O sistema reflete as alterações feitas pelo nutricionista e notifica o cliente.
+| Ações do Ator                      | Ações do Sistema                              |
+|------------------------------------|-----------------------------------------------|
+| 1. O cliente acessa a área de definição de objetivo. | 2. O sistema exibe as opções de objetivos (emagrecer, ganhar músculos, etc.). |
+| 3. O cliente seleciona um dos objetivos disponíveis. | 4. O sistema registra o objetivo selecionado e ajusta as recomendações e cálculos nutricionais. |
+| 5. O cliente confirma o objetivo escolhido. | 6. O sistema salva o objetivo e começa a monitorar o progresso com base no objetivo definido. |
+| 7. O nutricionista pode ajustar o objetivo do cliente de acordo com o acompanhamento do progresso. | 8. O sistema reflete as alterações feitas pelo nutricionista e notifica o cliente. |
 
 ---
 
 ## Fluxos Alternativos
 
 ### Fluxo Alternativo – Passo 3 - O cliente não escolhe um objetivo:
-
-- O cliente não seleciona nenhum dos objetivos.
-- O sistema exibe uma mensagem solicitando que o cliente escolha um objetivo antes de continuar.
+| Ações do Ator                      | Ações do Sistema                              |
+|------------------------------------|-----------------------------------------------|
+| 3. O cliente não seleciona nenhum dos objetivos. | 4. O sistema exibe uma mensagem solicitando que o cliente escolha um objetivo antes de continuar. |
 
 ---
 
@@ -87,8 +87,10 @@ O sistema deve refletir o novo objetivo definido pelo cliente e ajustar os relat
 
 ### Fluxo de Exceção – Passo 1 - O cliente não tem um perfil completo:
 
-- O cliente tenta acessar a área de definição de objetivo sem ter preenchido todas as informações necessárias.
-- O sistema alerta o cliente para completar seu perfil antes de definir um objetivo.
+| Ações do Ator                      | Ações do Sistema                              |
+|------------------------------------|-----------------------------------------------|
+| 1. O cliente tenta acessar a área de definição de objetivo sem ter preenchido todas as informações necessárias. | 2. O sistema alerta o cliente para completar seu perfil antes de definir um objetivo. |
+
 
 ---
 
