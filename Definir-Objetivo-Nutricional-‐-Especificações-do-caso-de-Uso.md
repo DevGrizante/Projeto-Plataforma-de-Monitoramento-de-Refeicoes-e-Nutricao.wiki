@@ -42,7 +42,7 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 | Identificador | UC004                     |
 |---------------|----------------------------|
 | Nome          | Definir Objetivo Nutricional|
-| Atores        | Cliente e Nutricionista    |
+| Atores        | Cliente|
 
 **Sumário:** Este caso de uso descreve o processo no qual o cliente define seu objetivo nutricional na plataforma (como emagrecer, ganhar massa muscular ou melhorar a saúde em geral). Com base no objetivo definido, o sistema poderá sugerir ajustes e monitorar o progresso do cliente.  
 **Complexidade:** Média  
@@ -70,7 +70,7 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 | 1. O cliente acessa a área de definição de objetivo. | 2. O sistema exibe as opções de objetivos (emagrecer, ganhar músculos, etc.). |
 | 3. O cliente seleciona um dos objetivos disponíveis. | 4. O sistema registra o objetivo selecionado e ajusta as recomendações e cálculos nutricionais. |
 | 5. O cliente confirma o objetivo escolhido. | 6. O sistema salva o objetivo e começa a monitorar o progresso com base no objetivo definido. |
-| 7. O nutricionista pode ajustar o objetivo do cliente de acordo com o acompanhamento do progresso. | 8. O sistema reflete as alterações feitas pelo nutricionista e notifica o cliente. |
+
 
 ---
 
