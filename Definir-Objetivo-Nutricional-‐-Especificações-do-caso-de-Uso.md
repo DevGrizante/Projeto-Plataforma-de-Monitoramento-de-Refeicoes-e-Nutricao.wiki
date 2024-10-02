@@ -9,7 +9,8 @@
 
 | Data       | Versão | Descrição                         | Autor            |
 |------------|--------|-----------------------------------|------------------|
-| 21/09/2021 | 1.0    | Especificação do caso de uso "Definir objetivo" | Jackson dos Anjos |
+| 21/09/2024 | 1.0    | Especificação do caso de uso "Definir objetivo" | Jackson dos Anjos |
+| 02/10/2024 | 1.1    | Reajustes nos requisitos | Jackson dos Anjos |
 
 ---
 
@@ -52,14 +53,21 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 - **RN1:** O sistema deve permitir a escolha de diferentes objetivos nutricionais.
 - **RN2:** As recomendações nutricionais devem ser ajustadas com base no objetivo.
 - **RN3:** Nutricionistas podem ajustar os objetivos do cliente conforme necessário.
+- **RN4:** O questionário deve ser completamente preenchido para que o sistema possa gerar recomendações precisas.
+- **RN5:** O sistema deve permitir ao cliente agendar consultas com uma Nutricionista a qualquer momento durante o processo.
+- **RN6:** As informações fornecidas pelo cliente no questionário devem ser armazenadas de forma segura e confidencial.
 
 ### Pré-condições
 
-- O usuário deve ter um perfil completo com informações como peso, altura, idade, sexo, nível de atividade física e objetivos gerais de saúde.
+- O usuário deve ter um perfil completo com informações básicas como peso, altura, idade, sexo, nível de atividade física e objetivos gerais de saúde.
+- O usuário deve estar preparado para responder a um questionário detalhado sobre seus hábitos e preferências alimentares.
 
 ### Pós-condições
 
-- O sistema deve refletir o novo objetivo definido pelo cliente e ajustar os relatórios de progresso de acordo com o objetivo.
+- O sistema registra o objetivo nutricional detalhado do cliente.
+- Uma Nutricionista é alocada para o cliente, e uma consulta é agendada, se necessário.
+- Um plano nutricional personalizado é criado e disponibilizado para o cliente.
+- O sistema ajusta as recomendações e inicia o monitoramento do progresso do cliente com base no plano definido.
 
 ---
 
@@ -67,9 +75,10 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 
 | Ações do Ator                      | Ações do Sistema                              |
 |------------------------------------|-----------------------------------------------|
-| 1. O cliente acessa a área de definição de objetivo. | 2. O sistema exibe as opções de objetivos (emagrecer, ganhar músculos, etc.). |
-| 3. O cliente seleciona um dos objetivos disponíveis. | 4. O sistema registra o objetivo selecionado e ajusta as recomendações e cálculos nutricionais. |
-| 5. O cliente confirma o objetivo escolhido. | 6. O sistema salva o objetivo e começa a monitorar o progresso com base no objetivo definido. |
+| 1. O cliente acessa a área de definição de objetivo nutricional. | 2. O sistema exibe um questionário detalhado sobre hábitos alimentares, objetivos de saúde, restrições alimentares, etc. |
+| 3. O cliente responde ao questionário, fornecendo informações detalhadas. | 4. O sistema analisa as respostas e sugere possíveis objetivos nutricionais e planos dietéticos. |
+| 5. O cliente revisa as sugestões e seleciona um objetivo e plano. | 6. O sistema aloca uma Nutricionista para acompanhar o cliente e possibilita o agendamento de uma consulta. |
+| 7. O cliente confirma o objetivo e agenda uma consulta com a Nutricionista, se necessário. | 8. O sistema salva o objetivo, atualiza o perfil do cliente e inicia o monitoramento do progresso com base no plano personalizado. |
 
 
 ---
@@ -79,7 +88,8 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 ### Fluxo Alternativo – Passo 3 - O cliente não escolhe um objetivo:
 | Ações do Ator                      | Ações do Sistema                              |
 |------------------------------------|-----------------------------------------------|
-| 3. O cliente não seleciona nenhum dos objetivos. | 4. O sistema exibe uma mensagem solicitando que o cliente escolha um objetivo antes de continuar. |
+| 3. O cliente decide não responder a todas as perguntas do questionário. | 4. O sistema informa que o questionário deve ser completamente preenchido para prosseguir e oferece a opção de salvar o progresso para continuar posteriormente. |
+| 5. O cliente não concorda com os objetivos e planos sugeridos pelo sistema. | 6. O sistema oferece a opção de agendar uma consulta direta com uma Nutricionista para elaborar um plano personalizado. |
 
 ---
 
@@ -90,6 +100,7 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 | Ações do Ator                      | Ações do Sistema                              |
 |------------------------------------|-----------------------------------------------|
 | 1. O cliente tenta acessar a área de definição de objetivo sem ter preenchido todas as informações necessárias. | 2. O sistema alerta o cliente para completar seu perfil antes de definir um objetivo. |
+| 2a.  O sistema encontra um erro ao carregar o questionário. | 2b. O sistema exibe uma mensagem de erro ao cliente e registra o problema para suporte técnico. |
 
 
 ---
@@ -101,3 +112,6 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 | RN1    | O sistema deve permitir a escolha de diferentes objetivos nutricionais. |
 | RN2    | As recomendações nutricionais devem ser ajustadas com base no objetivo. |
 | RN3    | Nutricionistas podem ajustar os objetivos do cliente conforme necessário. |
+| RN4    | O questionário deve ser completamente preenchido para que o sistema possa gerar recomendações precisas. |
+| RN5    | O sistema deve permitir ao cliente agendar consultas com uma Nutricionista a qualquer momento durante o processo. |
+| RN6    | As informações fornecidas pelo cliente no questionário devem ser armazenadas de forma segura e confidencial. |
