@@ -43,7 +43,7 @@ O objetivo deste documento é definir e descrever os requisitos funcionais do si
 
 ### Caso de Uso – Elaborar Plano Nutricional
 
-| Identificador | UC004                     |
+| Identificador | UC001                     |
 |---------------|----------------------------|
 | Nome          | Elaborar Plano Nutricional  |
 | Atores        | Nutricionista               |
