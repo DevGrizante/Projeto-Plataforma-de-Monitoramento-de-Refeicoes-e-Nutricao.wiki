@@ -92,7 +92,7 @@ Este caso de uso descreve o processo no qual o nutricionista elabora ou ajusta o
 
 ## Fluxos Alternativo
 
-### Fluxo Alternativo – Nutricionista solicita informações adicionais (Passo 9)
+### Fluxo Alternativo – Nutricionista solicita informações adicionais (Passo 5)
 
 | **Ações do Ator**                                  | **Ações do Sistema**                                                           |
 |----------------------------------------------------|--------------------------------------------------------------------------------|
