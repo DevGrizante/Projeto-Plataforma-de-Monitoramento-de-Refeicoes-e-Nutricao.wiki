@@ -25,7 +25,7 @@
 
 ## Objetivo do Documento
 
-Este documento identifica e descreve os requisitos do caso de uso "Definir objetivo" para o projeto da Plataforma de Monitoramento de Refeições e Nutrição, com foco na funcionalidade em que o cliente pode escolher um objetivo de saúde, como emagrecer, ganhar massa muscular, ou outro objetivo relacionado à saúde.
+Este documento identifica e descreve os requisitos do caso de uso "Definir objetivo" para o projeto da Plataforma de Monitoramento de Refeições e Nutrição, com foco na funcionalidade em que o cliente pode escolher um objetivo de saúde através de um questionário detalhado, que irá gerar recomendações personalizadas, um nutricionista para apoio, e o desenvolvimento de um plano nutricional personalizado.
 
 ---
 
@@ -35,6 +35,8 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 - **Nutricionista:** Profissional de saúde que auxilia o cliente a definir e atingir metas nutricionais.
 - **Definir objetivo:** Funcionalidade onde o cliente escolhe metas de saúde específicas, como emagrecer, ganhar massa muscular ou outro objetivo de saúde.
 - **Sistema:** Plataforma utilizada por clientes e nutricionistas para acompanhar refeições, metas e progressos.
+- **Questionário:** Um conjunto detalhado de perguntas que coleta informações sobre os hábitos alimentares, histórico de saúde, restrições alimentares e objetivos do cliente.
+- **Questionário:** Um conjunto detalhado de perguntas que coleta informações sobre os hábitos alimentares, histórico de saúde, restrições alimentares e objetivos do cliente.
 
 ---
 
@@ -43,9 +45,9 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 | Identificador | UC004                     |
 |---------------|----------------------------|
 | Nome          | Definir Objetivo Nutricional|
-| Atores        | Cliente|
+| Atores        | Cliente, Nutricionista |
 
-**Sumário:** Este caso de uso descreve o processo no qual o cliente define seu objetivo nutricional na plataforma (como emagrecer, ganhar massa muscular ou melhorar a saúde em geral). Com base no objetivo definido, o sistema poderá sugerir ajustes e monitorar o progresso do cliente.  
+**Sumário:** Este caso de uso descreve o processo no qual o cliente define seu objetivo nutricional na plataforma através de um questionário detalhado. Baseado nas respostas, um plano nutricional personalizado é criado, e um nutricionista é atribuído para guiar o cliente. O nutricionista revê as informações do cliente, da dicas de melhoria e monitora o seu progresso.   
 **Complexidade:** Média  
 
 ### Regras de Negócio
@@ -56,17 +58,23 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 - **RN4:** O questionário deve ser completamente preenchido para que o sistema possa gerar recomendações precisas.
 - **RN5:** O sistema deve permitir ao cliente agendar consultas com uma Nutricionista a qualquer momento durante o processo.
 - **RN6:** As informações fornecidas pelo cliente no questionário devem ser armazenadas de forma segura e confidencial.
+- **RN7:** A Nutricionista deve revisar as respostas do questionário e preparar recomendações antes da consulta.
+- **RN8:** O sistema deve permitir comunicação segura entre o cliente e a Nutricionista.
+- **RN9:** A Nutricionista pode ajustar os objetivos e planos do cliente conforme necessário após a consulta.
 
 ### Pré-condições
 
 - O usuário deve ter um perfil completo com informações básicas como peso, altura, idade, sexo, nível de atividade física e objetivos gerais de saúde.
 - O usuário deve estar preparado para responder a um questionário detalhado sobre seus hábitos e preferências alimentares.
+- O sistema deve ter Nutricionistas disponíveis para serem alocados aos clientes.
+- A Nutricionista deve ter acesso ao sistema para revisar informações dos clientes.
 
 ### Pós-condições
 
 - O sistema registra o objetivo nutricional detalhado do cliente.
-- Uma Nutricionista é alocada para o cliente, e uma consulta é agendada, se necessário.
-- Um plano nutricional personalizado é criado e disponibilizado para o cliente.
+- Uma Nutricionista é alocada para o cliente.
+- Uma consulta é agendada entre o cliente e a Nutricionista.
+- Um plano nutricional personalizado é preparado para discussão na consulta.
 - O sistema ajusta as recomendações e inicia o monitoramento do progresso do cliente com base no plano definido.
 
 ---
@@ -78,7 +86,8 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 | 1. O cliente acessa a área de definição de objetivo nutricional. | 2. O sistema exibe um questionário detalhado sobre hábitos alimentares, objetivos de saúde, restrições alimentares, etc. |
 | 3. O cliente responde ao questionário, fornecendo informações detalhadas. | 4. O sistema analisa as respostas e sugere possíveis objetivos nutricionais e planos dietéticos. |
 | 5. O cliente revisa as sugestões e seleciona um objetivo e plano. | 6. O sistema aloca uma Nutricionista para acompanhar o cliente e possibilita o agendamento de uma consulta. |
-| 7. O cliente confirma o objetivo e agenda uma consulta com a Nutricionista, se necessário. | 8. O sistema salva o objetivo, atualiza o perfil do cliente e inicia o monitoramento do progresso com base no plano personalizado. |
+| 7. O cliente confirma o objetivo e agenda uma consulta com a Nutricionista. | 8. O sistema confirma o agendamento e notifica o cliente e a Nutricionista. |
+| 9. A Nutricionista revisa as informações do cliente antes da consulta. | 10.O sistema salva o objetivo, atualiza o perfil do cliente e inicia o monitoramento do progresso com base no plano personalizado. |
 
 
 ---
@@ -115,3 +124,6 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 | RN4    | O questionário deve ser completamente preenchido para que o sistema possa gerar recomendações precisas. |
 | RN5    | O sistema deve permitir ao cliente agendar consultas com uma Nutricionista a qualquer momento durante o processo. |
 | RN6    | As informações fornecidas pelo cliente no questionário devem ser armazenadas de forma segura e confidencial. |
+| RN7    | A Nutricionista deve revisar as respostas do questionário e preparar recomendações antes da consulta. |
+| RN8    | O sistema deve permitir comunicação segura entre o cliente e a Nutricionista. |
+| RN9    | A Nutricionista pode ajustar os objetivos e planos do cliente conforme necessário após a consulta. |
