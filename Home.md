@@ -1,3 +1,4 @@
+
 # **Welcome to the Projeto-Plataforma-de-Monitoramento-de-Refeições-e-Nutrição wiki!**
 
 ## **Disciplina : Projeto de Software**
@@ -26,7 +27,7 @@ Um aplicativo onde os usuários podem registrar suas refeições diárias, calcu
 # ***Diagrama de Casos de Uso***
 
 
-![image](https://github.com/user-attachments/assets/925b47bf-8751-474f-b787-d12bf5c1532a)
+![imagem_2024-10-02_013607749](https://github.com/user-attachments/assets/c5629744-8eca-40b7-987d-fabca4293682)
 
 
 
