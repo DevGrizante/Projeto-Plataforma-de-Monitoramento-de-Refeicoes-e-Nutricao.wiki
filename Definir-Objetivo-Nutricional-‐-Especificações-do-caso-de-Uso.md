@@ -36,7 +36,9 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 - **Definir objetivo:** Funcionalidade onde o cliente escolhe metas de saúde específicas, como emagrecer, ganhar massa muscular ou outro objetivo de saúde.
 - **Sistema:** Plataforma utilizada por clientes e nutricionistas para acompanhar refeições, metas e progressos.
 - **Questionário:** Um conjunto detalhado de perguntas que coleta informações sobre os hábitos alimentares, histórico de saúde, restrições alimentares e objetivos do cliente.
-- **Questionário:** Um conjunto detalhado de perguntas que coleta informações sobre os hábitos alimentares, histórico de saúde, restrições alimentares e objetivos do cliente.
+- **Plano Nutricional Personalizado:** Um plano de dieta e estilo de vida adaptado às necessidades específicas do cliente, elaborado pela Nutricionista.
+- **Consulta:** Uma reunião (presencial ou virtual) entre o cliente e a Nutricionista para discutir o plano nutricional e o progresso.
+- **Acompanhamento:** O processo contínuo de monitoramento e ajuste do plano nutricional pelo cliente e pela Nutricionista.
 
 ---
 
