@@ -32,7 +32,7 @@ Um aplicativo onde os usuários podem registrar suas refeições diárias, calcu
 
 
 # ***Diagrama de Classes***
-![image](https://github.com/user-attachments/assets/7f3b49a5-f99a-45a1-8671-bfd12e290ba9)
+![image](https://github.com/user-attachments/assets/c4bc579b-0f48-4c71-aa5d-0a41c54512ff)
 
 
 
