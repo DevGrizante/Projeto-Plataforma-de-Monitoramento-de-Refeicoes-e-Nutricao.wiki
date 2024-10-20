@@ -4,7 +4,7 @@
 
 ### Especificação de Requisitos de Software
 
-#### Versão 1.2
+#### Versão 1.3
 
 ### Histórico de Revisão
 
@@ -13,6 +13,7 @@
 | 19/09/2024 | 1.0    | Especificação do Cenário            | Danilo Yui Honda     |
 | 22/09/2024 | 1.1    | Alteração nos requisitos            | Danilo Yui Honda     |
 | 02/10/2024 | 1.2    | Revisão conforme feedback recebido | Danilo Yui Honda     |
+| 19/10/2024 | 1.3    | Mudanças conforme feedback recebido | Danilo Yui Honda     |
 
 ---
 
