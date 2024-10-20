@@ -113,14 +113,7 @@ Este caso de uso descreve o processo no qual o nutricionista elabora ou ajusta o
 
 ---
 
-### 2.3 Fluxo Alternativo – Plano nutricional não é aprovado
 
-| **Ações do Ator**                                                      | **Ações do Sistema**                                                                       |
-|------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|
-| 1. O nutricionista elabora um plano, mas ao revisar, percebe que não segue as diretrizes nutricionais exigidas pela plataforma. | 2. O sistema notifica o nutricionista de que o plano não está de acordo com as regras de negócio (RN2). |
-| 3. O nutricionista ajusta o plano para que fique em conformidade com as diretrizes da plataforma. | 4. O sistema valida o novo plano e procede com o fluxo principal. |
-
----
 
 ## 3. Fluxos de Exceção
 
