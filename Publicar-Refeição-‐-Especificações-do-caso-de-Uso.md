@@ -51,10 +51,10 @@ O objetivo deste documento é definir e descrever os requisitos funcionais do si
 | Identificador | UC005                |
 |---------------|----------------------|
 | Nome          | Publicar Refeição     |
-| Atores        | Paciente              |
+| Atores        | Paciente, Nutricionista, Sistema |
 
 **Sumário**  
-Este caso de uso descreve o processo no qual o paciente publica uma refeição na plataforma. O paciente pode registrar os detalhes da refeição consumida, como alimentos, quantidades, horário e fotos. O sistema associa essa refeição ao período correto (café da manhã, lanche, etc.) e permite que o nutricionista revise o consumo e compare com o plano original.
+Este caso de uso descreve o processo no qual o paciente publica uma refeição na plataforma. O paciente pode registrar os detalhes da refeição consumida, como alimentos, quantidades, horário e fotos. O sistema associa essa refeição ao período correto (café da manhã, lanche, etc.) e permite que o nutricionista revise o consumo e compare com o plano original. Além disso, o sistema notifica o nutricionista sobre a refeição publicada.
 
 - **Complexidade**: Média
 
@@ -65,6 +65,7 @@ Este caso de uso descreve o processo no qual o paciente publica uma refeição n
 - **RN3**: O paciente pode adicionar fotos opcionais da refeição publicada.
 - **RN4**: O sistema deve associar a refeição ao período correspondente e compará-la ao cardápio proposto pelo nutricionista.
 - **RN5**: O sistema deve permitir que o paciente visualize o histórico de refeições publicadas e suas comparações com o planejado.
+- **RN6**: O sistema deve notificar o nutricionista sempre que uma refeição for publicada.
 
 ---
 
@@ -79,6 +80,7 @@ Este caso de uso descreve o processo no qual o paciente publica uma refeição n
 - A refeição será publicada e ficará disponível para o nutricionista revisar.
 - O paciente poderá visualizar a refeição publicada e sua comparação com o cardápio proposto.
 - O paciente pode ajustar a refeição publicada, se necessário, de acordo com o feedback do nutricionista.
+- O nutricionista será notificado sobre a publicação da refeição.
 
 ### Pontos de Inclusão
 
@@ -120,3 +122,4 @@ Este caso de uso descreve o processo no qual o paciente publica uma refeição n
 | RN3    | O paciente pode adicionar fotos opcionais da refeição publicada. |
 | RN4    | O sistema deve associar a refeição ao período correto e compará-la com o cardápio proposto pelo nutricionista. |
 | RN5    | O sistema deve permitir que o paciente visualize o histórico de refeições publicadas. |
+| RN6    | O sistema deve notificar o nutricionista sempre que uma refeição for publicada. |
