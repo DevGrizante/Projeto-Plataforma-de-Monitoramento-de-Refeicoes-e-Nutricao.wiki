@@ -27,7 +27,7 @@ Um aplicativo onde os usuários podem registrar suas refeições diárias, calcu
 # ***Diagrama de Casos de Uso***
 
 
-![image](https://github.com/user-attachments/assets/2da6eea8-6b41-4904-87c5-d3d937e0b791)
+![image](https://github.com/user-attachments/assets/31a9e5f5-edd1-4c3a-8534-6d92410fe575)
 
 
 
