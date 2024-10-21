@@ -2,7 +2,7 @@
 
 ## Especificação de Requisitos de Software
 
-### Versão 1.3
+### Versão 1.4
 
 ### Histórico de Revisão
 
@@ -12,6 +12,7 @@
 | 21/09/2024 | 1.1    | Alteração nos requisitos e ajustes no caso de uso | Luis Felipe Basacchi Darre    |
 | 01/10/2024 | 1.2    | Reajustes nos requisitos                        | Luis Felipe Basacchi Darre    |
 | 20/10/2024 | 1.3    | Reajustes nos requisitos conforme feedback                       | Luis Felipe Basacchi Darre    |
+| 20/10/2024 | 1.4    | Telas do Figma                       | Luis Felipe Basacchi Darre    |
 
 ---
 
