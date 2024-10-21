@@ -186,7 +186,7 @@ Ver Resultados dos Questionarios(Nutricionista):
 
 Elaborar Plano(Nutricionista):
 
-![image](https://github.com/user-attachments/assets/26cb620b-f31e-4e17-ab75-0463ba73c015)
+![image](https://github.com/user-attachments/assets/af68c42f-d3de-4894-882c-cfe1292d95a3)
 
 
 
