@@ -156,3 +156,37 @@ Este caso de uso descreve o processo no qual o nutricionista elabora ou ajusta o
 | RN1    | O plano deve ser ajustado periodicamente de acordo com o progresso do paciente.   |
 | RN2    | O plano deve seguir as diretrizes de nutrição estabelecidas pela plataforma.      |
 | RN3    | O nutricionista deve ter acesso às respostas do questionário preenchido pelo paciente. |
+
+---
+# Telas feitas no figma
+
+Login:
+
+![image](https://github.com/user-attachments/assets/19d9270f-b660-458e-937d-503fb1d6d01c)
+
+Cadastro:
+
+![image](https://github.com/user-attachments/assets/33778e2d-e449-4659-9947-56146c6f5973)
+
+Central de notificações:
+
+![image](https://github.com/user-attachments/assets/a6df16a2-9504-4abe-9e1e-2bc05528d785)
+
+Responder Questionario(Paciente):
+
+![image](https://github.com/user-attachments/assets/e966ac7d-35a1-4837-944a-326d601d9fd1)
+
+Acessar Plano Nutricional(Paciente):
+
+![image](https://github.com/user-attachments/assets/e66b3ab3-842d-4127-8eca-7ad226b16780)
+
+Ver Resultados dos Questionarios(Nutricionista):
+
+![image](https://github.com/user-attachments/assets/caa6fbdf-2bd5-434e-8775-13efa959c0fc)
+
+Elaborar Plano(Nutricionista):
+
+![image](https://github.com/user-attachments/assets/26cb620b-f31e-4e17-ab75-0463ba73c015)
+
+
+
