@@ -160,6 +160,10 @@ Este caso de uso descreve o processo no qual o nutricionista elabora ou ajusta o
 ---
 # Telas feitas no figma
 
+Home:
+
+![image](https://github.com/user-attachments/assets/b93fc71e-4bf3-4411-9a78-9c0c67a35e69)
+
 Login:
 
 ![image](https://github.com/user-attachments/assets/19d9270f-b660-458e-937d-503fb1d6d01c)
