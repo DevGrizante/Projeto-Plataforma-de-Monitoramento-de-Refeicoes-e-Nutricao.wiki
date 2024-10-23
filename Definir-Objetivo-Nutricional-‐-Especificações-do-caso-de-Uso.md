@@ -167,6 +167,9 @@ Visão do cliente sobre nutricionista:
 
 ![image](https://github.com/user-attachments/assets/6932aac1-327d-4002-bf68-6a872b0c51a9)
 
+Realizer agendamento:
+![image](https://github.com/user-attachments/assets/271bdd0f-2d8a-4aff-8991-9ac055223a4d)
+
 Verificar plano nutricional elaborado:
 
 ![image](https://github.com/user-attachments/assets/3fad48c1-e125-4e4b-8cf4-9e7535c54073)
