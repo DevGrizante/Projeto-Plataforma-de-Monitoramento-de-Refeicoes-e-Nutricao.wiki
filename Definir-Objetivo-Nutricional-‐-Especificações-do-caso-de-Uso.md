@@ -138,3 +138,14 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 ---
 # Telas feitas no Figma
 
+Home:
+
+![image](https://github.com/user-attachments/assets/b93fc71e-4bf3-4411-9a78-9c0c67a35e69)
+
+Login:
+
+![image](https://github.com/user-attachments/assets/19d9270f-b660-458e-937d-503fb1d6d01c)
+
+Cadastro:
+
+![image](https://github.com/user-attachments/assets/33778e2d-e449-4659-9947-56146c6f5973)
