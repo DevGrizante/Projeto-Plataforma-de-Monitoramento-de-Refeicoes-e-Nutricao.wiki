@@ -9,8 +9,9 @@
 
 | Data       | Versão | Descrição                         | Autor            |
 |------------|--------|-----------------------------------|------------------|
-| 21/09/2024 | 1.0    | Especificação do caso de uso "Definir objetivo" | Jackson dos Anjos |
-| 02/10/2024 | 1.1    | Reajustes nos requisitos | Jackson dos Anjos |
+| 19/09/2024 | 1.0    | Especificação do caso de uso "Definir objetivo" | Jackson dos Anjos |
+| 21/10/2024 | 1.1    | Alterações nos requisitos | Jackson dos Anjos |
+| 02/10/2024 | 1.2    | Reajustes nos requisitos | Jackson dos Anjos |
 
 ---
 
