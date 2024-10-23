@@ -169,7 +169,7 @@ Visão do cliente sobre nutricionista:
 
 Verificar plano nutricional elaborado:
 
-![image](https://github.com/user-attachments/assets/91f259ba-1b45-4fb7-b690-248ce0090a9f)
+![image](https://github.com/user-attachments/assets/3fad48c1-e125-4e4b-8cf4-9e7535c54073)
 
 Resultado do questionário (visão da nutricionista):
 
