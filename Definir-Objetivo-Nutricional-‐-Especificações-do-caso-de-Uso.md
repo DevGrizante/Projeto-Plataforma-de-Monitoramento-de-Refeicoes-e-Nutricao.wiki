@@ -10,8 +10,9 @@
 | Data       | Versão | Descrição                         | Autor            |
 |------------|--------|-----------------------------------|------------------|
 | 19/09/2024 | 1.0    | Especificação do caso de uso "Definir objetivo" | Jackson dos Anjos |
-| 21/10/2024 | 1.1    | Alterações na especificação do caso de uso | Jackson dos Anjos |
+| 21/09/2024 | 1.1    | Alterações na especificação do caso de uso | Jackson dos Anjos |
 | 02/10/2024 | 1.2    | Reajustes nos requisitos | Jackson dos Anjos |
+| 22/10/2024 | 1.3    | Alterações nos fluxos  | Jackson dos Anjos |
 
 ---
 
