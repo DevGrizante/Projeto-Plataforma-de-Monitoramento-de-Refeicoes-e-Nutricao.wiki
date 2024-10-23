@@ -180,6 +180,7 @@ Tirar dúvidas:
 ![image](https://github.com/user-attachments/assets/96b62ff6-887e-4b62-b8c5-926cce3ca976)
 
 Trocar nutricionista:
+
 ![image](https://github.com/user-attachments/assets/221f1c04-73e4-4103-a4ec-77077a6f51ec)
 
 Resultado do questionário (visão da nutricionista):
