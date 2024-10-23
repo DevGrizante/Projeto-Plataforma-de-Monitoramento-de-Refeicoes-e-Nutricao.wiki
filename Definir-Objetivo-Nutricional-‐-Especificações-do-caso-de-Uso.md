@@ -140,7 +140,7 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 
 Home:
 
-![image](https://github.com/user-attachments/assets/b93fc71e-4bf3-4411-9a78-9c0c67a35e69)
+![image](https://github.com/user-attachments/assets/40363ec4-d260-4e2c-8090-1b7ca6823ece)
 
 Login:
 
@@ -149,3 +149,30 @@ Login:
 Cadastro:
 
 ![image](https://github.com/user-attachments/assets/33778e2d-e449-4659-9947-56146c6f5973)
+
+Aba notificações:
+
+![image](https://github.com/user-attachments/assets/8bfed613-10e6-4cbe-8015-3c848c3167e8)
+
+Definir Objetivo:
+
+![image](https://github.com/user-attachments/assets/415bd1e5-7dcb-4a70-94ed-79cac682d797)
+
+Responder Questionário:
+
+![image](https://github.com/user-attachments/assets/415bd1e5-7dcb-4a70-94ed-79cac682d797)
+
+Visão do cliente sobre nutricionista:
+
+![image](https://github.com/user-attachments/assets/6932aac1-327d-4002-bf68-6a872b0c51a9)
+
+Verificar plano nutricional elaborado:
+
+![image](https://github.com/user-attachments/assets/91f259ba-1b45-4fb7-b690-248ce0090a9f)
+
+Resultado do questionário (visão da nutricionista):
+
+![image](https://github.com/user-attachments/assets/91f259ba-1b45-4fb7-b690-248ce0090a9f)
+
+
+
