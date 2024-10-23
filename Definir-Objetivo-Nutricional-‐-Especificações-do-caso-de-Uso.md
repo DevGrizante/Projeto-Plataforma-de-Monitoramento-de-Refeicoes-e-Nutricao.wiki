@@ -13,6 +13,7 @@
 | 21/09/2024 | 1.1    | Alterações na especificação do caso de uso | Jackson dos Anjos |
 | 02/10/2024 | 1.2    | Reajustes nos requisitos | Jackson dos Anjos |
 | 22/10/2024 | 1.3    | Alterações nos fluxos  | Jackson dos Anjos |
+| 23/10/2024 | 1.4    | Adicionei telas do Figma  | Jackson dos Anjos |
 
 ---
 
