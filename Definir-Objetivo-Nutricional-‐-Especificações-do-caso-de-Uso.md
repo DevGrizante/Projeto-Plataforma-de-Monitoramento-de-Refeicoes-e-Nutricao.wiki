@@ -175,6 +175,13 @@ Verificar plano nutricional elaborado:
 
 ![image](https://github.com/user-attachments/assets/3fad48c1-e125-4e4b-8cf4-9e7535c54073)
 
+Tirar dúvidas:
+
+![image](https://github.com/user-attachments/assets/96b62ff6-887e-4b62-b8c5-926cce3ca976)
+
+Trocar nutricionista:
+![image](https://github.com/user-attachments/assets/221f1c04-73e4-4103-a4ec-77077a6f51ec)
+
 Resultado do questionário (visão da nutricionista):
 
 ![image](https://github.com/user-attachments/assets/91f259ba-1b45-4fb7-b690-248ce0090a9f)
