@@ -160,7 +160,8 @@ Definir Objetivo:
 
 Responder Questionário:
 
-![image](https://github.com/user-attachments/assets/415bd1e5-7dcb-4a70-94ed-79cac682d797)
+![image](https://github.com/user-attachments/assets/27455eeb-f941-4130-b38d-737531c09fcb)
+
 
 Visão do cliente sobre nutricionista:
 
