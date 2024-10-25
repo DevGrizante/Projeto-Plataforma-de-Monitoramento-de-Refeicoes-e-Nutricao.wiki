@@ -36,6 +36,14 @@ Um aplicativo onde os usuários podem registrar suas refeições diárias, calcu
 
 
 
+# ***Telas do Figma***
+![image](https://github.com/user-attachments/assets/2c9a872b-160c-4552-b623-ca66dcd63779)
+![image](https://github.com/user-attachments/assets/ecace471-35b6-4168-bacb-57be4cb5e6b8)
+![image](https://github.com/user-attachments/assets/45a784cb-0f67-41e6-bb91-2aae24f14d51)
+![image](https://github.com/user-attachments/assets/c31594fb-2d85-491a-b70d-4a36c4f1b0f0)
+![image](https://github.com/user-attachments/assets/b4c02ecd-0b4a-430b-889a-70dfd25f9f17)
+
+
 
 
 
