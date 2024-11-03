@@ -159,6 +159,11 @@ Este caso de uso descreve o processo no qual o nutricionista elabora ou ajusta o
 | RN3    | O nutricionista deve ter acesso às respostas do questionário preenchido pelo paciente. |
 
 ---
+# Diagrama de Sequencia Inicial
+
+![Digrama Sequencia Inicial Plano Nutricional](https://github.com/user-attachments/assets/ad0b7cf7-a8a4-4017-8d81-af83c56af9e4)
+
+---
 # Telas feitas no figma
 
 Home:
