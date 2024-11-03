@@ -4,7 +4,7 @@
 
 ### Especificação de Requisitos de Software
 
-#### Versão 1.3
+#### Versão 1.4
 
 ### Histórico de Revisão
 
@@ -14,7 +14,8 @@
 | 22/09/2024 | 1.1    | Alteração nos requisitos            | Danilo Yui Honda     |
 | 02/10/2024 | 1.2    | Revisão conforme feedback recebido | Danilo Yui Honda     |
 | 19/10/2024 | 1.3    | Mudanças conforme feedback recebido | Danilo Yui Honda     |
-
+| 22/10/2024 | 1.4    | Telas do Figma adicionadas | Danilo Yui Honda     |
+| 03/11/2024 | 1.5    | Diagrama de sequência implementado | Danilo Yui Honda     |
 ---
 
 ## Sumário
@@ -124,3 +125,16 @@ Este caso de uso descreve o processo no qual o paciente publica uma refeição n
 | RN4    | O sistema deve associar a refeição ao período correto e compará-la com o cardápio proposto pelo nutricionista. |
 | RN5    | O sistema deve permitir que o paciente visualize o histórico de refeições publicadas. |
 | RN6    | O sistema deve notificar o nutricionista sempre que uma refeição for publicada. |
+
+## Telas do Figma
+
+![image](https://github.com/user-attachments/assets/5e36ba51-d9bf-4e3b-ac75-a1756ab025ce)
+![image](https://github.com/user-attachments/assets/f9e66c71-38a8-4281-a2b9-ffd66aa04f66)
+
+
+## Diagrama de sequência
+
+![image](https://github.com/user-attachments/assets/61422935-26b6-445f-9c5a-b7baa5b4c816)
+
+
+
