@@ -134,7 +134,7 @@ Este caso de uso descreve o processo no qual o paciente publica uma refeição n
 
 ## Diagrama de sequência
 
-![image](https://github.com/user-attachments/assets/61422935-26b6-445f-9c5a-b7baa5b4c816)
+![image](https://github.com/user-attachments/assets/482e0c50-c583-4307-b9c6-477102a70152)
 
 
 
