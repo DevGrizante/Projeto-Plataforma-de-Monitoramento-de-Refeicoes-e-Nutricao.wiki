@@ -135,6 +135,12 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 | RN7    | A Nutricionista deve revisar as respostas do questionário e preparar recomendações antes da consulta. |
 | RN8    | O sistema deve permitir comunicação segura entre o cliente e a Nutricionista. |
 | RN9    | A Nutricionista pode ajustar os objetivos e planos do cliente conforme necessário após a consulta. |
+---
+
+## Diagrama de Sequência Inicial
+
+![image](https://github.com/user-attachments/assets/40363ec4-d260-4e2c-8090-1b7ca6823ece)
+
 
 ---
 # Telas feitas no Figma
