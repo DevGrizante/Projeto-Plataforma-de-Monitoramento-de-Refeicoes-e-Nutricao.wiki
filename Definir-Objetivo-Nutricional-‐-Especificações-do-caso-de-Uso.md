@@ -106,7 +106,7 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 |------------------------------------|-----------------------------------------------|
 | 1. O cliente não está cadastrado na plataforma. | 2. O sistema o direciona para tela de cadastro. |
 | 3. O cliente decide não responder a todas as perguntas do questionário. | 4. O sistema informa que o questionário deve ser completamente preenchido para prosseguir e oferece a opção de salvar o progresso para continuar posteriormente. |
-| 5. O cliente não concorda com os objetivos e planos sugeridos pelo sistema. | 6. O sistema oferece a opção de agendar uma consulta direta com uma Nutricionista para elaborar um plano personalizado. |
+| 7. O cliente não concorda com os objetivos e planos sugeridos pelo sistema. | 8. O sistema oferece a opção de agendar uma consulta direta com uma Nutricionista para elaborar um plano personalizado. |
 
 ---
 
