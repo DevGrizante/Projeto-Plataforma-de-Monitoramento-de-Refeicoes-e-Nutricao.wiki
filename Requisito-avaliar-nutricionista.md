@@ -1,109 +1,140 @@
 # Plataforma de Monitoramento de Refeições e Nutrição
 
-## Especificação de Requisitos de Software - Versão 1.0
+## Especificação de Requisitos de Software
+
+**Versão 1.0**
+
+---
 
 ### Histórico de Revisão
 
-| Data       | Versão | Descrição                             | Autor                       |
-|------------|--------|---------------------------------------|-----------------------------|
-| 19/09/2024 | 1.0    | Especificação do Cenário              | Raphael Grizante da Silva   |
-| 21/09/2024 | 1.1    | Alteração dos requisitos              | Raphael Grizante da Silva   |
-| 01/10/2024 | 1.2    | Revisão conforme feedback recebido    | Raphael Grizante da Silva   |
-| 20/10/2024 | 1.3    | Inclusão de Critérios de Avaliação    | Raphael Grizante da Silva   |
+| Data       | Versão | Descrição                                | Autor                          |
+|------------|--------|------------------------------------------|--------------------------------|
+| 19/09/2024 | 1.0    | Especificação do Cenário                 | Raphael Grizante da Silva      |
+| 21/09/2024 | 1.1    | Alteração dos requisitos                 | Raphael Grizante da Silva      |
+| 01/10/2024 | 1.2    | Revisão conforme feedback recebido       | Raphael Grizante da Silva      |
+| 20/10/2024 | 1.3    | Inclusão de Critérios de Avaliação e Estrutura de Notas | Raphael Grizante da Silva |
+| 22/10/2024 | 1.4    | Inclusão das telas do Figma              | Raphael Grizante da Silva      |
+| 03/11/2024 | 1.5    | Diagrama de sequência implementado       | Raphael Grizante da Silva      |
 
 ---
 
-## Sumário
+### Sumário
 
-- Objetivo do Documento
-- Definições, Acrônimos e Abreviações
-- Caso de Uso - Nome do Caso de Uso
-- Regras de Negócio Casos de Uso
+- [Objetivo do Documento](#objetivo-do-documento)
+- [Definições, Acrônimos e Abreviações](#definições-acrônimos-e-abreviações)
+- [Caso de Uso – Nome do Caso de Uso](#caso-de-uso-nome-do-caso-de-uso)
+- [Regras de Negócio Casos de Uso](#regras-de-negócio-casos-de-uso)
 
 ---
 
-## Especificação de Requisitos de Software
+## Objetivo do Documento
 
-### Objetivo do Documento
+O objetivo deste documento é definir e descrever os requisitos funcionais do sistema de avaliação de nutricionistas, incluindo os casos de uso que envolvem a interação entre clientes, nutricionistas e o sistema. Este documento serve como um guia para o desenvolvimento e validação das funcionalidades, assegurando que as avaliações e feedbacks sejam coletados de forma eficiente e estruturada, detalhando os critérios específicos a serem avaliados.
 
-Este documento define e descreve os requisitos funcionais do sistema de avaliação de nutricionistas, incluindo os casos de uso entre clientes, nutricionistas e o sistema. Serve como guia para o desenvolvimento e validação das funcionalidades, garantindo uma coleta eficiente e estruturada de avaliações e feedbacks.
+## Definições, Acrônimos e Abreviações
 
-### Definições, Acrônimos e Abreviações
-
-- *Cliente*: Usuário que recebe serviços nutricionais e fornece avaliações.
-- *Nutricionista*: Profissional que fornece orientação nutricional e recebe feedback.
-- *Avaliação*: Notas e comentários dados pelo cliente sobre critérios como consulta, plano, plataforma e nutricionista.
-- *Sistema*: Plataforma digital para coleta e gerenciamento de avaliações.
-- *Feedback*: Comentário do cliente sobre o atendimento.
-- *Consulta*: Reunião (presencial ou virtual) entre cliente e nutricionista.
+- **Cliente**: Usuário do sistema que recebe serviços de orientação nutricional e fornece avaliações sobre os nutricionistas.
+- **Nutricionista**: Profissional registrado que fornece serviços de orientação nutricional e recebe feedback dos clientes.
+- **Avaliação**: Conjunto de informações fornecidas pelo cliente, composto por notas específicas para critérios como consulta, plano, plataforma e nutricionista.
+- **Sistema**: Plataforma digital utilizada para coletar e gerenciar avaliações dos nutricionistas.
+- **Feedback**: Comentário ou sugestão fornecida pelo cliente sobre a experiência de atendimento com o nutricionista.
+- **Consulta**: Reunião (presencial ou virtual) entre o cliente e o nutricionista.
 
 ---
 
 ## Especificação do Cenário
 
-### Caso de Uso - Avaliar Nutricionista
+### Caso de Uso – Avaliar Nutricionista
 
-- *Identificador*: UC002
-- *Nome*: Avaliar Nutricionista
-- *Atores*: Cliente, Sistema
-- *Sumário*: O cliente avalia o nutricionista e a eficácia do plano nutricional após uma consulta.
-- *Complexidade*: Média
+| Identificador | Nome               | Atores                | Sumário                                                                              |
+|---------------|--------------------|-----------------------|---------------------------------------------------------------------------------------|
+| UC002         | Avaliar Nutricionista | Cliente, Sistema      | O cliente avalia o nutricionista e a eficácia do plano nutricional após uma consulta. |
+
+**Complexidade**: Média
 
 #### Regras de Negócio
 
-1. O cliente só pode avaliar nutricionistas após uma consulta.
-2. A avaliação deve incluir uma nota de 1 a 5 e, opcionalmente, um comentário.
-3. O sistema valida se a consulta foi realizada antes de permitir a avaliação.
+- **RN1**: O cliente só pode avaliar nutricionistas após a realização de uma consulta.
+- **RN2**: A avaliação deve incluir uma nota (de 1 a 5) e, opcionalmente, um comentário.
+- **RN3**: O sistema deve validar se a consulta foi realizada antes de permitir a avaliação.
 
 #### Pré-condições
 
-- O cliente deve estar autenticado.
-- O cliente deve ter realizado uma consulta com o nutricionista.
+1. O cliente deve estar autenticado no sistema.
+2. O cliente deve ter realizado uma consulta com o nutricionista.
 
 #### Pós-condição
 
-- A avaliação é registrada no sistema e associada ao perfil do nutricionista.
-- O sistema atualiza estatísticas e KPIs do nutricionista.
+1. A avaliação é registrada no sistema e associada ao perfil do nutricionista e ao plano nutricional.
+2. O sistema atualiza as estatísticas e KPIs relacionados ao nutricionista.
 
-#### Pontos de Inclusão
+#### Fluxo Principal
 
-Incluir um fluxo para feedback detalhado sobre cada aspecto avaliado.
+1. O Cliente acessa o sistema e seleciona a opção de "Avaliar Nutricionista".
+2. O Sistema exibe uma lista de consultas realizadas e permite a seleção de nutricionistas para avaliação.
+3. O Cliente seleciona o nutricionista a ser avaliado.
+4. O Sistema apresenta um formulário de avaliação com campos para nota em cada critério (consulta, plano, plataforma, nutricionista) e comentário.
+5. O Cliente insere a nota de 1 a 5 e, opcionalmente, um comentário sobre a consulta.
+6. O Sistema valida as informações fornecidas e verifica se a consulta foi realizada.
+7. O Cliente confirma a avaliação.
+8. O Sistema registra a avaliação no perfil do nutricionista e envia uma confirmação ao cliente.
+9. O Cliente recebe uma mensagem de sucesso da avaliação.
+10. O Sistema armazena os dados da avaliação e atualiza as estatísticas do nutricionista.
 
-#### Pontos de Extensão
+#### Fluxos Alternativos
 
-Estender o caso de uso para cobrir avaliações contínuas durante o tratamento.
+**Fluxo Alternativo – Passo 4 - Condição**
 
----
+1. Se o cliente não selecionar um nutricionista ou plano, o sistema exibe uma mensagem de erro e retorna à lista de nutricionistas disponíveis para avaliação.
+2. O Sistema exibe uma lista de consultas realizadas e permite a seleção de nutricionistas e planos.
+3. O Sistema apresenta um formulário de avaliação com campos de nota e comentários.
 
-### Fluxo Principal
+#### Fluxos de Exceção
 
-| Passo | Ação do Ator                                          | Ação do Sistema                                                                 |
-|-------|-------------------------------------------------------|---------------------------------------------------------------------------------|
-| 1     | Cliente acessa o sistema e escolhe "Avaliar Nutricionista". | Sistema exibe uma lista de consultas realizadas.                                |
-| 2     | Cliente seleciona o nutricionista a ser avaliado.     | Sistema apresenta formulário para nota e comentário.                           |
-| 3     | Cliente insere a nota e comentário.                   | Sistema valida e verifica se a consulta foi realizada.                         |
-| 4     | Cliente confirma a avaliação.                         | Sistema registra avaliação e envia confirmação.                                |
-| 5     | Cliente recebe mensagem de sucesso.                   | Sistema atualiza estatísticas do nutricionista.                                 |
+**Fluxo de Exceção: Passo 2**
 
----
-
-### Fluxos Alternativos e de Exceção
-
-- *Alternativo - Passo 4*: Caso o cliente não selecione um nutricionista ou plano, o sistema exibe uma mensagem de erro.
-- *Exceção - Passo 2*: Se não houver consultas válidas, o sistema informa que não há consultas disponíveis para avaliação.
+1. Se o cliente não tiver consultas realizadas para avaliar, o sistema exibe uma mensagem informando que não há consultas válidas para avaliação.
+2. O Sistema valida as informações fornecidas e verifica se a consulta foi realizada.
+3. O Sistema registra a avaliação e envia uma confirmação ao cliente.
 
 ---
 
 ## Regras de Negócio Casos de Uso
 
-| Número | Regra de Negócio                                                                                     |
-|--------|------------------------------------------------------------------------------------------------------|
-| RN1    | O cliente só pode avaliar após consulta.                                                             |
-| RN2    | A avaliação inclui nota de 1 a 5 para cada critério.                                                 |
-| RN3    | Validação se a consulta foi realizada.                                                               |
-| RN4    | Avaliações armazenadas de forma segura e associadas ao nutricionista, plano, e critérios.            |
-| RN5    | Cliente pode revisar e editar avaliações anteriores.                                                 |
-| RN6    | Feedbacks negativos requerem comentário obrigatório.                                                 |
-| RN7    | Nutricionista acessa avaliações sem identificação do cliente.                                        |
-| RN8    | Cliente pode anonimizar avaliações.                                                                  |
-| RN9    | Sistema gera relatórios de desempenho detalhados para os nutricionistas.                             |
+| Número | Regra de Negócio                                                                                              |
+|--------|---------------------------------------------------------------------------------------------------------------|
+| RN1    | O cliente só pode avaliar nutricionistas após a realização de uma consulta.                                   |
+| RN2    | A avaliação deve incluir uma nota (de 1 a 5) para cada critério, como consulta, plano, e nutricionista.       |
+| RN3    | O sistema deve validar se a consulta foi realizada antes de permitir a avaliação.                             |
+| RN4    | As avaliações devem ser armazenadas de forma segura e associadas ao nutricionista e ao plano nutricional.     |
+| RN5    | O sistema deve permitir que o cliente revise e edite suas avaliações anteriores.                              |
+| RN6    | Feedbacks negativos devem ser acompanhados de um campo de comentário obrigatório, para descrição do motivo.   |
+| RN7    | O nutricionista deve ter acesso às avaliações feitas sobre ele, mas sem identificar o cliente.                |
+| RN8    | O sistema deve oferecer a opção de anonimizar as avaliações, se desejado pelo cliente.                        |
+| RN9    | O sistema deve disponibilizar relatórios de desempenho detalhados para os nutricionistas.                     |
+
+---
+
+## Telas e Diagrama de Sequência
+
+**Tela de Login**  
+![image](https://github.com/user-attachments/assets/0ecab0be-74af-472e-9539-634cc1937300)
+
+**Selecionar nutricionista**  
+![image](https://github.com/user-attachments/assets/66e93476-592e-43f9-a477-c4b1bc63dbdb)
+
+![image](https://github.com/user-attachments/assets/8e30c2aa-f228-4d48-9ab5-2c7435c3493d)
+
+**Avaliar nutricionista**  
+![image](https://github.com/user-attachments/assets/8e30c2aa-f228-4d48-9ab5-2c7435c3493d)
+
+**Formulário de avaliação**  
+![image](https://github.com/user-attachments/assets/a5bd0229-b63e-4715-92f6-107ecf0ed5eb)
+
+**Confirmação de avaliação**  
+![image](https://github.com/user-attachments/assets/a472a8a2-a64d-48b3-a9ff-065927fcb9cd)
+
+
+**Diagrama de sequência**
+![image](https://github.com/user-attachments/assets/70f0adba-23a7-497b-8d8a-a6998e83dbea)
