@@ -91,10 +91,10 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 | Ações do Ator                      | Ações do Sistema                              |
 |------------------------------------|-----------------------------------------------|
 | 1. O cliente acessa o app e entra na área de definição de objetivo nutricional. | 2. O sistema exibe um questionário detalhado sobre hábitos alimentares, objetivos de saúde, restrições alimentares, etc. |
-| 3. O cliente responde ao questionário, fornecendo informações detalhadas. | 4. O sistema analisa as respostas e sugere possíveis objetivos nutricionais e planos dietéticos. |
-| 5. O cliente revisa as sugestões e seleciona um objetivo e plano. | 6. O sistema aloca uma Nutricionista para acompanhar o cliente e possibilita o agendamento de uma consulta. |
+| 3. O cliente responde ao questionário, fornecendo informações detalhadas. | 4. O sistema analisa as respostas e sugere possíveis objetivos nutricionais. |
+| 5. O cliente seleciona um objetivo e plano. | 6. O sistema sugere um plano dietético para o cliente e aloca uma Nutricionista para acompanhar o cliente e possibilita o agendamento de uma consulta. |
 | 7. O cliente confirma o objetivo e agenda uma consulta com a Nutricionista. | 8. O sistema confirma o agendamento e notifica o cliente e a Nutricionista. |
-| 9. A Nutricionista revisa as informações do cliente antes da consulta. | 10. O sistema salva o objetivo, atualiza o perfil do cliente e inicia o monitoramento do progresso com base no plano personalizado. |
+| 9. A Nutricionista revisa as informações e dieta do cliente pós consulta. | 10. O sistema salva o objetivo, atualiza o perfil do cliente e inicia o monitoramento do progresso com base no plano personalizado. |
 
 
 ---
