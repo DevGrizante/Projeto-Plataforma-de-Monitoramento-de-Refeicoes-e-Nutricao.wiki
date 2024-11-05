@@ -14,7 +14,7 @@
 | 02/10/2024 | 1.2    | Reajustes nos requisitos | Jackson dos Anjos |
 | 22/10/2024 | 1.3    | Alterações nos fluxos  | Jackson dos Anjos |
 | 23/10/2024 | 1.4    | Adicionei telas do Figma  | Jackson dos Anjos |
-| 04/11/2024 | 1.5    | Diagrama de Sequência Inicial  | Jackson dos Anjos |
+| 04/11/2024 | 1.5    | Diagrama de Sequência Inicial e ajuste no fluxo principal  | Jackson dos Anjos |
 
 ---
 
@@ -139,7 +139,7 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 
 ## Diagrama de Sequência Inicial
 
-![image](https://github.com/user-attachments/assets/40363ec4-d260-4e2c-8090-1b7ca6823ece)
+![image](https://github.com/user-attachments/assets/7b0a12cc-af56-4b8f-b69f-6190d0422995)
 
 
 ---
