@@ -119,22 +119,26 @@ O objetivo deste documento é definir e descrever os requisitos funcionais do si
 ## Telas e Diagrama de Sequência
 
 **Tela de Login**  
+
 ![image](https://github.com/user-attachments/assets/0ecab0be-74af-472e-9539-634cc1937300)
 
-**Selecionar nutricionista**  
+**Selecionar nutricionista** 
+ 
 ![image](https://github.com/user-attachments/assets/66e93476-592e-43f9-a477-c4b1bc63dbdb)
 
-![image](https://github.com/user-attachments/assets/8e30c2aa-f228-4d48-9ab5-2c7435c3493d)
-
 **Avaliar nutricionista**  
+
 ![image](https://github.com/user-attachments/assets/8e30c2aa-f228-4d48-9ab5-2c7435c3493d)
 
 **Formulário de avaliação**  
+
 ![image](https://github.com/user-attachments/assets/a5bd0229-b63e-4715-92f6-107ecf0ed5eb)
 
 **Confirmação de avaliação**  
+
 ![image](https://github.com/user-attachments/assets/a472a8a2-a64d-48b3-a9ff-065927fcb9cd)
 
 
 **Diagrama de sequência**
+
 ![image](https://github.com/user-attachments/assets/70f0adba-23a7-497b-8d8a-a6998e83dbea)
