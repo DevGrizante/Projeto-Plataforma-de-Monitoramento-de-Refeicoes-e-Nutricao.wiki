@@ -140,7 +140,8 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 
 ## Diagrama de Sequência Inicial
 
-![image](https://github.com/user-attachments/assets/7b0a12cc-af56-4b8f-b69f-6190d0422995)
+![image](https://github.com/user-attachments/assets/a0ce9d37-2533-40a5-ab9f-a83714e93447)
+![image](https://github.com/user-attachments/assets/7fb50f24-f7a6-4ce6-9638-7081f712c300)
 
 
 ---
