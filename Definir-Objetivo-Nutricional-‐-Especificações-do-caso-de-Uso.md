@@ -142,6 +142,7 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 
 ![image](https://github.com/user-attachments/assets/79126bac-f1be-48fa-8ffc-de2f1124e891)
 ![image](https://github.com/user-attachments/assets/bff169d2-611c-4887-96e2-123c3be4c700)
+![Novo mural](https://github.com/user-attachments/assets/787a302a-2eba-4812-8414-aaf32c06acb4)
 
 
 ---
