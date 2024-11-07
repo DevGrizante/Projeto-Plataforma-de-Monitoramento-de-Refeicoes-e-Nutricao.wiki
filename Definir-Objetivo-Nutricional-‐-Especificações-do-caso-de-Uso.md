@@ -15,6 +15,7 @@
 | 22/10/2024 | 1.3    | Alterações nos fluxos  | Jackson dos Anjos |
 | 23/10/2024 | 1.4    | Adicionei telas do Figma  | Jackson dos Anjos |
 | 04/11/2024 | 1.5    | Diagrama de Sequência Inicial e ajuste no fluxo principal  | Jackson dos Anjos |
+| 07/11/2024 | 1.6    | Ajuste no Diagrama de Sequência Inicial | Jackson dos Anjos |
 
 ---
 
