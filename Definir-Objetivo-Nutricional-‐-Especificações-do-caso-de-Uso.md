@@ -16,6 +16,7 @@
 | 23/10/2024 | 1.4    | Adicionei telas do Figma  | Jackson dos Anjos |
 | 04/11/2024 | 1.5    | Diagrama de Sequência Inicial e ajuste no fluxo principal  | Jackson dos Anjos |
 | 07/11/2024 | 1.6    | Ajuste no Diagrama de Sequência Inicial | Jackson dos Anjos |
+| 08/11/2024 | 1.7    | Adicionei Diagrama de Sequência Completo| Jackson dos Anjos |
 
 ---
 
@@ -139,6 +140,11 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 ---
 
 ## Diagrama de Sequência Inicial
+
+![diagrama de sequencia inicial](https://github.com/user-attachments/assets/3892dc34-e1c0-4439-a6ca-820cfcd9adb4)
+
+
+## Diagrama de Sequência Completo
 
 ![Novo mural](https://github.com/user-attachments/assets/787a302a-2eba-4812-8414-aaf32c06acb4)
 
