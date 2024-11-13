@@ -19,11 +19,11 @@
 ---
 
 ## Sumário
-
-- Objetivo do Documento
-- Definições, Acrônimos e Abreviações
-- Caso de Uso – Publicar refeição
-- Regras de Negócio Casos de Uso
+- [Objetivo do Documento](#objetivo-do-documento)
+- [Definições, Acrônimos e Abreviações](#definições-acrônimos-e-abreviações)
+- [Caso de Uso – Publicar refeição](#caso-de-uso--publicar-refeição)
+- [Regras de Negócio dos Casos de Uso](#regras-de-negócio)
+- [Telas do Figma](#Telas-feitas-no-Figma)
 
 ---
 
@@ -84,14 +84,6 @@ Este caso de uso descreve o processo no qual o paciente publica uma refeição n
 - O paciente pode ajustar a refeição publicada, se necessário, de acordo com o feedback do nutricionista.
 - O nutricionista será notificado sobre a publicação da refeição.
 
-### Pontos de Inclusão
-
-- **Ajustar Refeição Planejada**: O paciente pode editar uma refeição já planejada pelo nutricionista, caso tenha consumido algo diferente do planejado.
-
-### Pontos de Extensão
-
-- **Adicionar Foto da Refeição**: O paciente pode adicionar uma foto da refeição para uma análise visual complementar pelo nutricionista.
-
 ---
 
 ## Fluxo Principal
@@ -112,6 +104,7 @@ Este caso de uso descreve o processo no qual o paciente publica uma refeição n
 |--------------------------------------------------------|----------------------------------------------------|
 | 3. O paciente não insere todas as informações obrigatórias. | 4. O sistema alerta o paciente sobre os campos obrigatórios que faltam ser preenchidos. |
 | 3.1 O paciente consome uma refeição diferente do planejado. | 4.1 O sistema oferece a opção de ajuste da refeição planejada com a refeição realizada. |
+| 3.2 O cliente não está cadastrado na plataforma. | 4.2 O sistema o direciona para tela de cadastro. |
 
 ---
 
