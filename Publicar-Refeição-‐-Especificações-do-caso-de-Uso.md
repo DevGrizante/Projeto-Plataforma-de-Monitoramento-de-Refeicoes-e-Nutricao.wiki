@@ -15,8 +15,8 @@
 | 02/10/2024 | 1.2    | Revisão conforme feedback recebido | Danilo Yui Honda     |
 | 19/10/2024 | 1.3    | Mudanças conforme feedback recebido | Danilo Yui Honda     |
 | 22/10/2024 | 1.4    | Telas do Figma adicionadas | Danilo Yui Honda     |
-| 03/11/2024 | 1.5    | Diagrama de sequência implementado | Danilo Yui Honda     |
-| 13/11/2024 | 1.6    | Diagrama de sequência implementado | Danilo Yui Honda     |
+| 03/11/2024 | 1.5    | Diagrama de sequência inicial implementado | Danilo Yui Honda     |
+| 13/11/2024 | 1.6    | Diagrama de sequência final implementado | Danilo Yui Honda     |
 ---
 
 ## Sumário
