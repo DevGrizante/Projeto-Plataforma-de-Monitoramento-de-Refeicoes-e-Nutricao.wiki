@@ -17,6 +17,7 @@
 | 04/11/2024 | 1.5    | Diagrama de Sequência Inicial e ajuste no fluxo principal  | Jackson dos Anjos |
 | 07/11/2024 | 1.6    | Ajuste no Diagrama de Sequência Inicial | Jackson dos Anjos |
 | 08/11/2024 | 1.7    | Adicionei Diagrama de Sequência Completo| Jackson dos Anjos |
+| 13/11/2024 | 1.8    | Adicionei Diagrama de Classes | Jackson dos Anjos |
 
 ---
 
