@@ -1,7 +1,9 @@
 
-# **Welcome to the Projeto-Plataforma-de-Monitoramento-de-Refeições-e-Nutrição wiki!**
+# **Plataforma de Monitoramento de Refeições e Nutrição**
 
 ## **Disciplina : Projeto de Software**
+
+A plataforma de monitoramento de refeições permite que os usuários registrem suas refeições diárias, calculando o valor nutricional de cada alimento consumido, incluindo calorias e macronutrientes. Com funcionalidades de acompanhamento de metas de saúde, os usuários podem visualizar o progresso em direção a objetivos específicos, como perda de peso, ganho de massa muscular ou melhora nos habitos alimentares. Profissionais de saúde também podem acessar a plataforma para monitorar o progresso dos pacientes, oferecendo suporte e ajustes nos planos alimentares com base nos dados registrados.
 
 # ***Integrantes/ Mini-currículo:***
 
