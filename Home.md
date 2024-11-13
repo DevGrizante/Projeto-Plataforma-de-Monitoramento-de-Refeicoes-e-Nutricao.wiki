@@ -12,7 +12,6 @@ O VitaTrack permite que os usuários registrem suas refeições diárias, calcul
 ## **Disciplina : Projeto de Software**
 
 # ***Integrantes / Mini-currículo:***
-- [Integrantes](#integrantes)
 
 Danilo Yui Honda - 10419625
     -Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie, atualmente cursando o quarto semestre, faço parte da Residência MackLeaps, onde colaboro com colegas para desenvolver projetos para empresas parceiras da universidade. Nesse projeto, utilizamos tecnologias como React, TypeScript, Tailwind e Node, aplicando metodologias ágeis para entregar produtos de qualidade. Além disso, trabalho na Secretaria Municipal de Direitos Humanos e Cidadania, onde desenvolvo e dou suporte ao SIAD, um sistema que organiza e gerencia dados essenciais para programas sociais em São Paulo, utilizando PHP e Laravel. Na faculdade estudo/estudei Python, SQL, C, Java, HTML, CSS, JavaScript e até Assembly. Com minha fluência em inglês e espanhol intermediário, estou sempre pronto para novos desafios e oportunidades de aprendizado.
