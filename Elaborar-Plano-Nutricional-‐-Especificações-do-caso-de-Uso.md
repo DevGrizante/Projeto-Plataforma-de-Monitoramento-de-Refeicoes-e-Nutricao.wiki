@@ -2,7 +2,7 @@
 
 ## Especificação de Requisitos de Software
 
-### Versão 1.5
+### Versão 1.6.2
 
 ### Histórico de Revisão
 
@@ -14,7 +14,8 @@
 | 20/10/2024 | 1.3    | Reajustes nos requisitos conforme feedback                       | Luis Felipe Basacchi Darre    |
 | 20/10/2024 | 1.4    | Telas do Figma                       | Luis Felipe Basacchi Darre    |
 | 03/11/2024 | 1.5    | Diagrama de Sequencia Inicial                       | Luis Felipe Basacchi Darre    |
-| 10/11/2024 | 1.5    | Diagrama de Sequencia Completo                       | Luis Felipe Basacchi Darre    |
+| 10/11/2024 | 1.6.1    | Diagrama de Sequencia Completo                       | Luis Felipe Basacchi Darre    |
+| 13/11/2024 | 1.6.2    | Diagrama de Sequencia Completo com ajustes                       | Luis Felipe Basacchi Darre    |
 
 ---
 
@@ -168,7 +169,7 @@ Este caso de uso descreve o processo no qual o nutricionista elabora ou ajusta o
 ---
 # Diagrama de Sequencia Completo
 
-![SequenciaCompleto](https://github.com/user-attachments/assets/c14ca819-70e1-4529-903c-ebcb6173d482)
+![image](https://github.com/user-attachments/assets/a29c6ce3-4cd0-4848-82a9-6ad5aa349154)
 
 ---
 # Telas feitas no figma
