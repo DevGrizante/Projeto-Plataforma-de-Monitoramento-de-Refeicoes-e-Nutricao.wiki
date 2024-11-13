@@ -169,7 +169,7 @@ Este caso de uso descreve o processo no qual o nutricionista elabora ou ajusta o
 ---
 # Diagrama de Sequencia Completo
 
-![image](https://github.com/user-attachments/assets/a29c6ce3-4cd0-4848-82a9-6ad5aa349154)
+![image](https://github.com/user-attachments/assets/95081240-94bf-412a-9d26-d6ba7396b517)
 
 ---
 # Telas feitas no figma
