@@ -26,12 +26,6 @@ Raphael Grizante Da Silva - 10416979
     -Estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie. Procuro estágio na área, sou proativo, trabalho em equipe, e busco constantemente aprender e aprofundar meus conhecimentos.
 
 
-***Tema do Projeto:***
-
-Um aplicativo onde os usuários podem registrar suas refeições diárias, calcular o valor nutricional (calorias, macros, vitaminas) e monitorar seu progresso em direção a metas de saúde, como perda de peso, ganho de massa muscular ou manutenção. Profissionais de saúde também podem acompanhar o progresso de seus pacientes através da plataforma.
-
-
-
 # ***Diagrama de Casos de Uso***
 
 
