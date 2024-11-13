@@ -4,7 +4,7 @@
 
 ### Especificação de Requisitos de Software
 
-#### Versão 1.4
+#### Versão 1.6
 
 ### Histórico de Revisão
 
@@ -16,6 +16,7 @@
 | 19/10/2024 | 1.3    | Mudanças conforme feedback recebido | Danilo Yui Honda     |
 | 22/10/2024 | 1.4    | Telas do Figma adicionadas | Danilo Yui Honda     |
 | 03/11/2024 | 1.5    | Diagrama de sequência implementado | Danilo Yui Honda     |
+| 13/11/2024 | 1.6    | Diagrama de sequência implementado | Danilo Yui Honda     |
 ---
 
 ## Sumário
@@ -23,7 +24,10 @@
 - [Definições, Acrônimos e Abreviações](#definições-acrônimos-e-abreviações)
 - [Caso de Uso – Publicar refeição](#caso-de-uso--publicar-refeição)
 - [Regras de Negócio dos Casos de Uso](#regras-de-negócio)
-- [Telas do Figma](#Telas-feitas-no-Figma)
+- [Fluxo de Exceção e Fluxos Alternativos](#Fluxo-de-Exceção-e-Fluxos-Alternativos)
+- [Telas do Figma](#Telas-do-figma)
+- [Diagrama de sequência inicial](#Diagrama-de-sequência-inicial)
+- [Diagrama de sequência final](#Diagrama-de-sequência-final)
 
 ---
 
@@ -97,14 +101,43 @@ Este caso de uso descreve o processo no qual o paciente publica uma refeição n
 |                                                        | 7. O sistema envia uma notificação ao nutricionista informando sobre a nova refeição publicada. |
 
 ---
+## Fluxo de Exceção e Fluxos Alternativos
 
-### Fluxo Alternativo – Passo 3
+### Fluxo Alternativo 1: Acesso à seção de refeições
 
-| Ações do Ator                                          | Ações do Sistema                                   |
-|--------------------------------------------------------|----------------------------------------------------|
-| 3. O paciente não insere todas as informações obrigatórias. | 4. O sistema alerta o paciente sobre os campos obrigatórios que faltam ser preenchidos. |
-| 3.1 O paciente consome uma refeição diferente do planejado. | 4.1 O sistema oferece a opção de ajuste da refeição planejada com a refeição realizada. |
-| 3.2 O cliente não está cadastrado na plataforma. | 4.2 O sistema o direciona para tela de cadastro. |
+| Ações do Ator                                                         | Ações do Sistema                                                                         |
+|-----------------------------------------------------------------------|------------------------------------------------------------------------------------------|
+| 1a. O paciente tenta acessar a seção de refeições sem estar autenticado. | 1a1. O sistema redireciona o paciente para a tela de login e exibe uma mensagem solicitando autenticação. |
+
+### Fluxo Alternativo 2: Informações incompletas
+
+| Ações do Ator                                               | Ações do Sistema                                                   |
+|-------------------------------------------------------------|--------------------------------------------------------------------|
+| 3a. O paciente não preenche todos os campos obrigatórios.       | 3a1. O sistema exibe uma mensagem de erro informando sobre os campos obrigatórios que estão faltando. |
+
+### Fluxo Alternativo 3: Refeição fora do período permitido
+
+| Ações do Ator                                                           | Ações do Sistema                                                       |
+|-------------------------------------------------------------------------|------------------------------------------------------------------------|
+| 3.1a. O paciente tenta registrar uma refeição em um período inválido (ex.: jantar fora do horário estipulado). | 3.1a1. O sistema exibe uma mensagem de erro informando que o período de tempo é incorreto e solicita a correção do horário da refeição. |
+
+### Fluxo Alternativo 4: Ajuste de refeição
+
+| Ações do Ator                                                        | Ações do Sistema                                                         |
+|----------------------------------------------------------------------|--------------------------------------------------------------------------|
+| 5a. O paciente consome uma refeição diferente da planejada.             | 5a1. O sistema oferece a opção de ajuste da refeição planejada, permitindo a substituição ou edição da refeição para melhor refletir o consumo realizado. |
+
+### Fluxo de Exceção 1: Falha ao salvar refeição
+
+| Ações do Ator                                                        | Ações do Sistema                                                         |
+|----------------------------------------------------------------------|--------------------------------------------------------------------------|
+| 6a. O sistema encontra um erro ao salvar a refeição devido a problemas de conexão ou erro de banco de dados. | 6a1. O sistema exibe uma mensagem de erro informando que ocorreu uma falha ao salvar a refeição e sugere ao paciente tentar novamente mais tarde. |
+
+### Fluxo de Exceção 2: Falha na notificação ao nutricionista
+
+| Ações do Ator                                                        | Ações do Sistema                                                         |
+|----------------------------------------------------------------------|--------------------------------------------------------------------------|
+| 7a. O sistema não consegue enviar a notificação ao nutricionista devido a uma falha de rede ou serviço. | 7a1. O sistema salva a refeição normalmente, mas exibe uma mensagem ao paciente informando que a notificação ao nutricionista será enviada assim que o serviço for restabelecido. |
 
 ---
 
@@ -119,15 +152,23 @@ Este caso de uso descreve o processo no qual o paciente publica uma refeição n
 | RN5    | O sistema deve permitir que o paciente visualize o histórico de refeições publicadas. |
 | RN6    | O sistema deve notificar o nutricionista sempre que uma refeição for publicada. |
 
+---
+
 ## Telas do Figma
 
 ![image](https://github.com/user-attachments/assets/5e36ba51-d9bf-4e3b-ac75-a1756ab025ce)
 ![image](https://github.com/user-attachments/assets/f9e66c71-38a8-4281-a2b9-ffd66aa04f66)
 
+---
 
-## Diagrama de sequência
+## Diagrama de sequência inicial
 
-![image](https://github.com/user-attachments/assets/482e0c50-c583-4307-b9c6-477102a70152)
+![image](https://github.com/user-attachments/assets/c70b46f1-bad2-4b04-9ed8-f1f284e6708e)
+
+---
+
+## Diagrama de sequência final
+![image](https://github.com/user-attachments/assets/a155d871-1b5c-4fc3-a193-2f1d29a6eafe)
 
 
 
