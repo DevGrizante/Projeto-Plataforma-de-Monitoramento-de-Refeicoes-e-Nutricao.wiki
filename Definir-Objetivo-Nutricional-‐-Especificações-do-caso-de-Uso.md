@@ -150,6 +150,9 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 ![Novo mural](https://github.com/user-attachments/assets/787a302a-2eba-4812-8414-aaf32c06acb4)
 
 
+## Diagrama de Classes para caso de uso
+
+
 ---
 # Telas feitas no Figma
 
