@@ -152,6 +152,8 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 
 ## Diagrama de Classes para caso de uso
 
+![diagrama_classe_individual](https://github.com/user-attachments/assets/27aae0d7-895b-41d9-8e97-1efa39b8521f)
+
 
 ---
 # Telas feitas no Figma
