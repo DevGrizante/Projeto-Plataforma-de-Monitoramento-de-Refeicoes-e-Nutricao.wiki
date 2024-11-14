@@ -172,6 +172,12 @@ Este caso de uso descreve o processo no qual o nutricionista elabora ou ajusta o
 ![image](https://github.com/user-attachments/assets/95081240-94bf-412a-9d26-d6ba7396b517)
 
 ---
+
+# Diagrama de Classes
+
+![image](https://github.com/user-attachments/assets/3c1d1467-1e0d-4fee-bd6b-8b69615f5610)
+
+---
 # Telas feitas no figma
 
 Home:
