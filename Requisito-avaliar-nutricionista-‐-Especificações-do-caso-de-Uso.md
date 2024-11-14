@@ -16,7 +16,8 @@
 | 20/10/2024 | 1.3    | Inclusão de Critérios de Avaliação e Estrutura de Notas | Raphael Grizante da Silva |
 | 22/10/2024 | 1.4    | Inclusão das telas do Figma              | Raphael Grizante da Silva      |
 | 03/11/2024 | 1.5    | Diagrama de sequência implementado       | Raphael Grizante da Silva      |
-| 10/11/2024 | 1.6    | Diagrama de sequência Completo Implementado| Raphael Grizante da Silva      |
+| 10/11/2024 | 1.6    | Diagrama de sequência completo implementado| Raphael Grizante da Silva      |
+| 12/11/2024 | 1.6.1    | Diagrama de classe Implementado| Raphael Grizante da Silva      |
 
 ---
 
@@ -143,3 +144,7 @@ O objetivo deste documento é definir e descrever os requisitos funcionais do si
 **Diagrama de sequência completo**
 
 ![image](https://github.com/user-attachments/assets/4547aa08-0fe6-4642-ac2b-07a923222f76)
+
+**Diagrama de classe completo**
+
+![image](https://github.com/user-attachments/assets/18517e84-8211-41cc-b465-64d1d0b73a63)
