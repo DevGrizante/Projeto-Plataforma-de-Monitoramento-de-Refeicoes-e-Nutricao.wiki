@@ -153,6 +153,7 @@ Este documento identifica e descreve os requisitos do caso de uso "Definir objet
 ## Diagrama de Classes para caso de uso
 
 ![diagrama_classe_individual](https://github.com/user-attachments/assets/27aae0d7-895b-41d9-8e97-1efa39b8521f)
+![diagrama de classe individual _ jack](https://github.com/user-attachments/assets/1f9f0a86-3abf-4de1-a1cd-69a7f7fd1d3d)
 
 
 ---
