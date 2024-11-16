@@ -2,7 +2,7 @@
 
 ## Especificação de Requisitos de Software
 
-### Versão 1.6.2
+### Versão 1.7
 
 ### Histórico de Revisão
 
@@ -16,6 +16,7 @@
 | 03/11/2024 | 1.5    | Diagrama de Sequencia Inicial                       | Luis Felipe Basacchi Darre    |
 | 10/11/2024 | 1.6.1    | Diagrama de Sequencia Completo                       | Luis Felipe Basacchi Darre    |
 | 13/11/2024 | 1.6.2    | Diagrama de Sequencia Completo com ajustes                       | Luis Felipe Basacchi Darre    |
+| 13/11/2024 | 1.7    | Diagrama de Classes                      | Luis Felipe Basacchi Darre    |
 
 ---
 
