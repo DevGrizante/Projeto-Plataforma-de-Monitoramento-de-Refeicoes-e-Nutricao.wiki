@@ -28,6 +28,7 @@
 - [Telas do Figma](#Telas-do-figma)
 - [Diagrama de sequência inicial](#Diagrama-de-sequência-inicial)
 - [Diagrama de sequência final](#Diagrama-de-sequência-final)
+- [Diagrama de classe](#Diagrama-de-classe)
 
 ---
 
@@ -170,5 +171,8 @@ Este caso de uso descreve o processo no qual o paciente publica uma refeição n
 ## Diagrama de sequência final
 ![image](https://github.com/user-attachments/assets/e760b3fa-622a-4cae-9ce0-06e82bdc9b94)
 
+---
 
+## Diagrama de classe
+![image](https://github.com/user-attachments/assets/cf4263b2-9e19-45f8-869d-11f8d09c1018)
 
