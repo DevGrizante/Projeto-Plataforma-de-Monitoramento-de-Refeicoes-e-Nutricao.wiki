@@ -176,7 +176,7 @@ Este caso de uso descreve o processo no qual o nutricionista elabora ou ajusta o
 
 # Diagrama de Classes
 
-![image](https://github.com/user-attachments/assets/3c1d1467-1e0d-4fee-bd6b-8b69615f5610)
+![image](https://github.com/user-attachments/assets/47e44f52-05da-454c-babf-9bcaf037b188)
 
 ---
 # Telas feitas no figma
