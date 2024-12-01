@@ -146,12 +146,13 @@ Este caso de uso descreve o processo no qual o paciente publica uma refeição n
 
 | Número | Regra de Negócio                                                                 |
 |--------|----------------------------------------------------------------------------------|
-| RN1    | A refeição deve ser publicada com informações suficientes para análise do nutricionista.   |
-| RN2    | O sistema deve validar se todas as informações obrigatórias foram preenchidas corretamente antes de permitir a publicação. |
-| RN3    | O paciente pode adicionar fotos opcionais da refeição publicada. |
-| RN4    | O sistema deve associar a refeição ao período correto e compará-la com o cardápio proposto pelo nutricionista. |
-| RN5    | O sistema deve permitir que o paciente visualize o histórico de refeições publicadas. |
-| RN6    | O sistema deve notificar o nutricionista sempre que uma refeição for publicada. |
+| RN1    | O paciente deve estar logado para que possa publicar refeições.   |
+| RN2    | A refeição deve ser publicada com informações suficientes para análise do nutricionista.   |
+| RN3    | O sistema deve validar se todas as informações obrigatórias foram preenchidas corretamente antes de permitir a publicação. |
+| RN4    | O paciente pode adicionar fotos opcionais da refeição publicada. |
+| RN5    | O sistema deve associar a refeição ao período correto e compará-la com o cardápio proposto pelo nutricionista. |
+| RN6    | O sistema deve permitir que o paciente visualize o histórico de refeições publicadas. |
+| RN7    | O sistema deve notificar o nutricionista sempre que uma refeição for publicada. |
 
 ---
 
