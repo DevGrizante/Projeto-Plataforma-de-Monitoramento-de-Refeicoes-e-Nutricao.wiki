@@ -165,7 +165,8 @@ Este caso de uso descreve o processo no qual o paciente publica uma refeição n
 
 ## Diagrama de sequência inicial
 
-![Publicar Refeicao Inicial](https://github.com/user-attachments/assets/addfbce5-8e22-4515-b115-7f123ce745e9)
+![Publicar Refeicao Inicial](https://github.com/user-attachments/assets/973b7cb2-5524-419d-9bfd-7413e62c00d0)
+
 
 Diagramas de referência
 
@@ -177,7 +178,8 @@ Diagramas de referência
 ---
 
 ## Diagrama de sequência final
-![image](https://github.com/user-attachments/assets/e760b3fa-622a-4cae-9ce0-06e82bdc9b94)
+
+![Publicar Refeicao Detralhado](https://github.com/user-attachments/assets/10524886-769c-4939-9373-a105441f68d6)
 
 ---
 
