@@ -165,7 +165,14 @@ Este caso de uso descreve o processo no qual o paciente publica uma refeição n
 
 ## Diagrama de sequência inicial
 
-![image](https://github.com/user-attachments/assets/b369b35c-c026-4111-b668-15be24583300)
+![Publicar Refeicao Inicial](https://github.com/user-attachments/assets/addfbce5-8e22-4515-b115-7f123ce745e9)
+
+Diagramas de referência
+
+![Paciente nao existe](https://github.com/user-attachments/assets/c6389857-2522-48c1-8e2b-fc171c19c3a9)
+
+![Insercao de Itens Incompleta](https://github.com/user-attachments/assets/3b2213e1-30a0-4aef-954c-91d35dc2069a)
+
 
 ---
 
