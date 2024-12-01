@@ -34,7 +34,7 @@ Raphael Grizante Da Silva - 10416979
 
 
 # ***Diagrama de Classes***
-![image](https://github.com/user-attachments/assets/b9e090d2-9247-4314-9033-668a50a19a2c)
+![Class Diagram0](https://github.com/user-attachments/assets/8d3d77d5-77b1-49f6-b13f-0722fc6d9838)
 
 
 
