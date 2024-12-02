@@ -179,10 +179,13 @@ Diagramas de referência
 
 ## Diagrama de sequência final
 
-![Publicar Refeicao Detralhado](https://github.com/user-attachments/assets/10524886-769c-4939-9373-a105441f68d6)
+![Publicar Refeicao](https://github.com/user-attachments/assets/bb96aed2-e3ef-4cce-9832-8c9a20681851)
+
 
 ---
 
 ## Diagrama de classe
-![image](https://github.com/user-attachments/assets/cf4263b2-9e19-45f8-869d-11f8d09c1018)
+
+![Class Diagram1](https://github.com/user-attachments/assets/944c0c27-4737-4894-ae6f-5ca8e4f234ea)
+
 
