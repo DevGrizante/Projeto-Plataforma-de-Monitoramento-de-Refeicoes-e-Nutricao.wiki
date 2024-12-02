@@ -186,6 +186,6 @@ Diagramas de referência
 
 ## Diagrama de classe
 
-![Class Diagram1](https://github.com/user-attachments/assets/944c0c27-4737-4894-ae6f-5ca8e4f234ea)
+![Class Diagram caso](https://github.com/user-attachments/assets/8a2d5e4a-8ade-4760-9c69-7cd82eda6db1)
 
 
