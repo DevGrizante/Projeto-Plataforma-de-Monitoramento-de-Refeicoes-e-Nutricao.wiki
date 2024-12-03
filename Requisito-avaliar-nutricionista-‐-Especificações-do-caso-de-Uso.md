@@ -142,10 +142,23 @@ O objetivo deste documento é definir e descrever os requisitos funcionais do si
 ![image](https://github.com/user-attachments/assets/a472a8a2-a64d-48b3-a9ff-065927fcb9cd)
 
 
+**Diagrama de sequência inicial**
+
+![image](https://github.com/user-attachments/assets/924a5abc-543b-4ff2-b52e-41383af0e2ce)
+
+
+**Diagrama de referência**
+
+![image](https://github.com/user-attachments/assets/27e50fef-571b-4669-aab6-6d379ed95b9c)
+
+![image](https://github.com/user-attachments/assets/3b9ab0db-7fdd-476b-a6a5-f8bf6b7de2d3)
+
+
 **Diagrama de sequência completo**
 
-![image](https://github.com/user-attachments/assets/4547aa08-0fe6-4642-ac2b-07a923222f76)
+![image](https://github.com/user-attachments/assets/d88c745f-7043-4925-885e-c16575ce9092)
+
 
 **Diagrama de classe completo**
 
-![image](https://github.com/user-attachments/assets/18517e84-8211-41cc-b465-64d1d0b73a63)
+![image](https://github.com/user-attachments/assets/344371b1-5a8b-4b97-8ddb-14966cf306ee)
