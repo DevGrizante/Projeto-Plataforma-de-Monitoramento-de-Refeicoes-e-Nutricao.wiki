@@ -144,8 +144,7 @@ O objetivo deste documento é definir e descrever os requisitos funcionais do si
 
 **Diagrama de sequência inicial**
 
-![image](https://github.com/user-attachments/assets/924a5abc-543b-4ff2-b52e-41383af0e2ce)
-
+![image](https://github.com/user-attachments/assets/6c6c4c0a-d138-4fac-ad87-935041e63138)
 
 **Diagramas de referência**
 
