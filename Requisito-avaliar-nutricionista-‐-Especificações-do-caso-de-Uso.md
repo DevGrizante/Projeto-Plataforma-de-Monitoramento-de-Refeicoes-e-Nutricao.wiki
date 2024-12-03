@@ -17,7 +17,8 @@
 | 22/10/2024 | 1.4    | Inclusão das telas do Figma              | Raphael Grizante da Silva      |
 | 03/11/2024 | 1.5    | Diagrama de sequência implementado       | Raphael Grizante da Silva      |
 | 10/11/2024 | 1.6    | Diagrama de sequência completo implementado| Raphael Grizante da Silva      |
-| 12/11/2024 | 1.6.1    | Diagrama de classe Implementado| Raphael Grizante da Silva      |
+| 12/11/2024 | 1.6.1  | Diagrama de classe Implementado| Raphael Grizante da Silva      |
+| 01/12/2024 | 1.7    | Correção dos diagramas de sequência e de classe | Raphael Grizante da Silva |
 
 ---
 
