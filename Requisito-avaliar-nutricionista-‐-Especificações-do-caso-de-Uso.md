@@ -155,7 +155,8 @@ O objetivo deste documento é definir e descrever os requisitos funcionais do si
 
 **Diagrama de sequência completo**
 
-![image](https://github.com/user-attachments/assets/66bb7cce-bc8e-471c-8339-067ccddce37f)
+![image](https://github.com/user-attachments/assets/59d8d5cf-e098-430e-9032-51c16660583e)
+
 
 **Diagrama de classe completo**
 
