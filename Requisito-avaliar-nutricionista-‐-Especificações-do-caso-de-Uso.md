@@ -147,7 +147,7 @@ O objetivo deste documento é definir e descrever os requisitos funcionais do si
 ![image](https://github.com/user-attachments/assets/924a5abc-543b-4ff2-b52e-41383af0e2ce)
 
 
-**Diagrama de referência**
+**Diagramas de referência**
 
 ![image](https://github.com/user-attachments/assets/27e50fef-571b-4669-aab6-6d379ed95b9c)
 
