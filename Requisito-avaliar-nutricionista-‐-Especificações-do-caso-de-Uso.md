@@ -160,4 +160,4 @@ O objetivo deste documento é definir e descrever os requisitos funcionais do si
 
 **Diagrama de classe completo**
 
-![image](https://github.com/user-attachments/assets/9d00a026-89d1-4139-b05e-37e141eefa46)
+![image](https://github.com/user-attachments/assets/867be3d3-d691-4252-912b-eac814384ead)
